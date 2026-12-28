@@ -1,0 +1,56 @@
+# Nested backend repo (tracked & deployed separately at bharath-ii/inthistownbackend)
+/Server/
+
+# Local reference & gameplay videos
+/Sample/
+/*.mp4
+
+# Unity generated folders
+InThisTownUnity/[Ll]ibrary/
+InThisTownUnity/[Tt]emp/
+InThisTownUnity/[Oo]bj/
+InThisTownUnity/[Bb]uild/
+InThisTownUnity/[Bb]uilds/
+InThisTownUnity/[Ll]ogs/
+InThisTownUnity/[Uu]ser[Ss]ettings/
+InThisTownUnity/[Mm]emoryCaptures/
+InThisTownUnity/[Rr]ecordings/
+InThisTownUnity/.vs/
+InThisTownUnity/.vscode/
+InThisTownUnity/.idea/
+
+# Unity generated IDE / build files
+InThisTownUnity/*.csproj
+InThisTownUnity/*.unityproj
+InThisTownUnity/*.sln
+InThisTownUnity/*.slnx
+InThisTownUnity/*.suo
+InThisTownUnity/*.tmp
+InThisTownUnity/*.user
+InThisTownUnity/*.userprefs
+InThisTownUnity/*.pidb
+InThisTownUnity/*.booproj
+InThisTownUnity/*.svd
+InThisTownUnity/*.pdb
+InThisTownUnity/*.mdb
+InThisTownUnity/*.opendb
+InThisTownUnity/*.VC.db
+InThisTownUnity/*.pidb.meta
+InThisTownUnity/*.pdb.meta
+InThisTownUnity/*.mdb.meta
+InThisTownUnity/sysinfo.txt
+InThisTownUnity/crashlytics-build.properties
+
+# Build outputs & signing secrets
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.keystore
+*.jks
+*.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db

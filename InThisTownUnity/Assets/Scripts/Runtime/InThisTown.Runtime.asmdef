@@ -1,0 +1,38 @@
+{
+  "name": "InThisTown.Runtime",
+  "rootNamespace": "InThisTown.Runtime",
+  "references": [
+    "InThisTown.Core",
+    "UnityEngine.UI",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.ARSubsystems",
+    "Unity.XR.CoreUtils",
+    "Unity.InputSystem",
+    "Unity.InferenceEngine"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "com.unity.xr.arfoundation",
+      "expression": "5.0.0",
+      "define": "AR_FOUNDATION_PRESENT"
+    },
+    {
+      "name": "com.unity.inputsystem",
+      "expression": "1.7.0",
+      "define": "INPUT_SYSTEM_PRESENT"
+    },
+    {
+      "name": "com.unity.ai.inference",
+      "expression": "2.0.0",
+      "define": "SENTIS_PRESENT"
+    }
+  ],
+  "noEngineReferences": false
+}

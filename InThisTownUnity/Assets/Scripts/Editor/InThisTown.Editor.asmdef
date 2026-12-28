@@ -1,0 +1,39 @@
+{
+  "name": "InThisTown.Editor",
+  "rootNamespace": "InThisTown.Editor",
+  "references": [
+    "InThisTown.Core",
+    "InThisTown.Runtime",
+    "Unity.XR.ARFoundation",
+    "Unity.XR.Management",
+    "Unity.XR.Management.Editor",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "com.unity.xr.arfoundation",
+      "expression": "5.0.0",
+      "define": "AR_FOUNDATION_PRESENT"
+    },
+    {
+      "name": "com.unity.xr.management",
+      "expression": "4.0.0",
+      "define": "XR_MANAGEMENT_PRESENT"
+    },
+    {
+      "name": "com.unity.render-pipelines.universal",
+      "expression": "14.0.0",
+      "define": "URP_PRESENT"
+    }
+  ],
+  "noEngineReferences": false
+}
